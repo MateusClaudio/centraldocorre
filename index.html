@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0756b1" />
+
+  <!-- SEO: título e descrição com as principais palavras-chave de busca -->
+  <title>Central do Corre | Ferramentas para ambulantes e autônomos da Bahia</title>
+  <meta name="description" content="Ferramentas gratuitas para ambulantes, autônomos e trabalhadores informais da Bahia: calcule o preço justo, conheça seus direitos, proteja-se no trabalho e ganhe visibilidade. Sem cadastro." />
+  <meta name="keywords" content="ferramentas para ambulantes, calculadora de preço para ambulante, trabalho informal Bahia, direitos do MEI, empreendedorismo periférico, vitrine da favela, Salvador" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="author" content="Central do Corre" />
+  <meta name="geo.region" content="BR-BA" />
+  <meta name="geo.placename" content="Salvador, Bahia" />
+  <link rel="canonical" href="https://centraldocorre.netlify.app/" />
+
+  <!-- SEO: Open Graph (WhatsApp, Facebook, LinkedIn) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="Central do Corre" />
+  <meta property="og:title" content="Central do Corre | Ferramentas gratuitas para quem trabalha por conta própria" />
+  <meta property="og:description" content="Calcule o preço justo, conheça seus direitos e ganhe visibilidade. Ferramentas gratuitas para ambulantes, autônomos e trabalhadores informais da Bahia." />
+  <meta property="og:url" content="https://centraldocorre.netlify.app/" />
+  <meta property="og:image" content="https://centraldocorre.netlify.app/assets/img/og-cover.jpg" />
+  <meta property="og:image:width" content="1376" />
+  <meta property="og:image:height" content="768" />
+  <meta property="og:image:alt" content="Central do Corre: ferramentas gratuitas para quem trabalha por conta própria na Bahia" />
+
+  <!-- SEO: Twitter/X -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Central do Corre | Ferramentas gratuitas para quem trabalha por conta própria" />
+  <meta name="twitter:description" content="Calcule o preço justo, conheça seus direitos e ganhe visibilidade. Ferramentas gratuitas para trabalhadores informais da Bahia." />
+  <meta name="twitter:image" content="https://centraldocorre.netlify.app/assets/img/og-cover.jpg" />
+
+  <link rel="stylesheet" href="assets/css/tokens.css" />
+  <link rel="stylesheet" href="assets/css/base.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+  <link rel="stylesheet" href="assets/css/sections.css" />
+
+  <!-- SEO: dados estruturados (schema.org) para o Google entender o site e as ferramentas -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://centraldocorre.netlify.app/#site",
+        "url": "https://centraldocorre.netlify.app/",
+        "name": "Central do Corre",
+        "inLanguage": "pt-BR",
+        "description": "Plataforma que reúne ferramentas gratuitas para ambulantes, autônomos e trabalhadores informais da Bahia."
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://centraldocorre.netlify.app/#organizacao",
+        "name": "Central do Corre",
+        "url": "https://centraldocorre.netlify.app/",
+        "areaServed": { "@type": "State", "name": "Bahia" },
+        "knowsLanguage": "pt-BR"
+      },
+      {
+        "@type": "ItemList",
+        "name": "Ferramentas gratuitas para trabalhadores por conta própria",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "Guia do Trampo",
+              "url": "https://6b09accad68e8163cfa964c3--guia-do-trampo.netlify.app/",
+              "applicationCategory": "BusinessApplication",
+              "operatingSystem": "Web",
+              "description": "SOS, clima e hidratação, direitos do MEI, saúde mental e contestação de penalidades de aplicativos.",
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "BRL" },
+              "inLanguage": "pt-BR"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "Gerência Aí",
+              "url": "https://registraai2026.web.app/",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Web",
+              "description": "Calculadora de preço para ambulantes: custo real, preço mínimo, metas do dia e Raio-X do cálculo.",
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "BRL" },
+              "inLanguage": "pt-BR"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "Minas no Corre",
+              "url": "https://minas-no-corre.lovable.app/",
+              "applicationCategory": "BusinessApplication",
+              "operatingSystem": "Web",
+              "description": "Vitrine de mulheres negras empreendedoras do Nordeste, com cursos, histórias e comunidade.",
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "BRL" },
+              "inLanguage": "pt-BR"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "Dignitec: A Vitrine da Favela",
+              "url": "https://dignitec-conecta-salvador.lovable.app/",
+              "applicationCategory": "BusinessApplication",
+              "operatingSystem": "Web",
+              "description": "Vitrine digital que reúne negócios e talentos da favela e aproxima quem produz de quem quer comprar por perto.",
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "BRL" },
+              "inLanguage": "pt-BR"
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- Barra de acessibilidade -->
+  <div class="topbar" id="acessibilidade">
+    <div class="container topbar__inner">
+      <div class="topbar__group">
+        <span class="topbar__label">Acessibilidade</span>
+        <div class="a11y" role="group" aria-label="Tamanho da letra">
+          <button type="button" class="a11y__btn" id="a11y-decrease" aria-label="Diminuir o tamanho da letra">A-</button>
+          <button type="button" class="a11y__btn" id="a11y-increase" aria-label="Aumentar o tamanho da letra">A+</button>
+          <button type="button" class="a11y__btn" id="a11y-reset" aria-label="Restaurar o tamanho da letra">A</button>
+        </div>
+        <button type="button" class="a11y__btn a11y__btn--contrast" id="a11y-contrast" aria-pressed="false" title="Alternar alto contraste">
+          <svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18">
+            <path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z" fill="none" stroke="currentColor" stroke-width="1.8" />
+            <path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor" />
+          </svg>
+          <span class="sr-only">Alto contraste</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cabeçalho -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="#conteudo" aria-label="Central do Corre — início">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="32" height="32">
+            <rect width="32" height="32" rx="4" fill="#0756b1" />
+            <path d="M16 8l7 12H9z" fill="#e5231b" />
+          </svg>
+        </span>
+        <span class="brand__name">Central do <b>Corre</b></span>
+      </a>
+
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="menu-principal">
+        <span class="sr-only">Abrir menu</span>
+        <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+      </button>
+
+      <nav class="site-nav" id="menu-principal" aria-label="Navegação principal">
+        <a href="#ferramentas">Ferramentas</a>
+        <a href="#calculadora">Calculadora</a>
+        <details class="nav-dropdown">
+          <summary>
+            O movimento
+            <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4">
+              <path d="M6 9l6 6 6-6" />
+            </svg>
+          </summary>
+          <div class="nav-dropdown__menu">
+            <a href="#como-funciona">Como funciona</a>
+            <a href="#parceiros">Parceiros</a>
+            <a href="#participar">Como participar</a>
+          </div>
+        </details>
+        <a href="#participar">Participar</a>
+        <button type="button" class="nav-cta" data-open-form="Participar agora">Participar agora</button>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn--outline btn--sm" data-open-form="Participar agora">Participar agora</button>
+        <a class="btn btn--sm" href="#ferramentas">Usar agora</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <p class="hero__eyebrow">Movimento de trabalhadores por conta própria · Bahia</p>
+        <h1 class="hero__title">O que a Central do Corre pode fazer por você hoje?</h1>
+        <p class="hero__lead">
+          Ferramentas gratuitas para você cobrar o preço justo, conhecer seus direitos e ser visto.
+          Criadas por estudantes da rede pública estadual e prontas para usar.
+        </p>
+
+        <form class="search" role="search" action="#ferramentas">
+          <svg class="search__icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="7" /><path d="M20 20l-3.2-3.2" />
+          </svg>
+          <label class="sr-only" for="busca">Busque por ferramenta ou palavra-chave</label>
+          <input id="busca" class="search__input" type="search" autocomplete="off"
+                 placeholder="Busque por ferramenta ou palavra-chave." />
+        </form>
+
+        <div class="cta-group">
+          <a class="btn btn--lg" href="#ferramentas">Ver as ferramentas</a>
+          <a class="btn btn--outline btn--lg" href="#calculadora">Calcular meu preço</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- NÚMEROS -->
+    <section class="band band--stats" aria-label="Números do trabalho no Brasil">
+      <div class="container">
+        <ul class="stats">
+          <li class="stat">
+            <span class="stat__value">38,1%</span>
+            <p class="stat__desc">da população ocupada do Brasil estava na informalidade em 2025.
+              <span class="stat__src">IBGE/PNAD Contínua, citado no DETD do Gerência Aí.</span>
+            </p>
+          </li>
+          <li class="stat">
+            <span class="stat__value">1,7 mi</span>
+            <p class="stat__desc">de pessoas tinham aplicativos como principal fonte de renda no 3º trim. de 2024.
+              <span class="stat__src">IBGE, citado no DETD do Guia do Trampo.</span>
+            </p>
+          </li>
+          <li class="stat">
+            <span class="stat__value">4 em 1</span>
+            <p class="stat__desc">proteção, renda, visibilidade e comunidade em um só lugar para quem trabalha na rua.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- FERRAMENTAS -->
+    <section class="section" id="ferramentas">
+      <div class="container">
+        <h2 class="section-title">Ferramentas em destaque</h2>
+        <p class="lead">Escolha pelo que você precisa hoje. As quatro já estão no ar — e são de graça.</p>
+
+        <div class="filters" id="tool-filters" role="group" aria-label="Filtrar ferramentas por necessidade"></div>
+        <p class="results-count" id="tool-count" aria-live="polite"></p>
+        <div class="cards-grid" id="tool-grid"></div>
+      </div>
+    </section>
+
+    <!-- PARTICIPAR -->
+    <section class="section section--alt" id="participar">
+      <div class="container">
+        <h2 class="section-title">Entre no movimento</h2>
+        <p class="lead">Escolha o caminho certo para você. Leva menos de um minuto.</p>
+
+        <div class="cards-grid">
+          <article class="servico servico--azul">
+            <div class="servico__body">
+              <span class="servico__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 20v-1.5a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4V20" /><circle cx="9.5" cy="7" r="3.2" /><path d="M17 11.5l1.6 1.6L22 9.8" />
+                </svg>
+              </span>
+              <h3 class="servico__title">Sou trabalhador(a)</h3>
+              <p class="servico__desc">Use as ferramentas e conte o que ainda falta no seu dia a dia.</p>
+            </div>
+            <div class="servico__foot">
+              <span>Começar agora</span>
+              <a class="servico__go" href="#ferramentas" aria-label="Começar agora">→</a>
+            </div>
+          </article>
+
+          <article class="servico servico--vermelho">
+            <div class="servico__body">
+              <span class="servico__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="7" /><path d="M20 20l-3.4-3.4" /><path d="M11 8v6M8 11h6" />
+                </svg>
+              </span>
+              <h3 class="servico__title">Sou pesquisador(a)</h3>
+              <p class="servico__desc">Estude o trabalho informal com dados abertos e consentidos.</p>
+            </div>
+            <div class="servico__foot">
+              <button type="button" class="servico__go servico__go--wide" data-open-form="Propor parceria — pesquisador(a)">Propor parceria →</button>
+            </div>
+          </article>
+
+          <article class="servico servico--azul">
+            <div class="servico__body">
+              <span class="servico__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 8l-4 4 4 4" /><path d="M15 8l4 4-4 4" />
+                </svg>
+              </span>
+              <h3 class="servico__title">Tenho um software</h3>
+              <p class="servico__desc">Traga sua ferramenta para o ecossistema e alcance mais gente.</p>
+            </div>
+            <div class="servico__foot">
+              <button type="button" class="servico__go servico__go--wide" data-open-form="Propor parceria — tenho um software">Propor parceria →</button>
+            </div>
+          </article>
+
+          <article class="servico servico--vermelho">
+            <div class="servico__body">
+              <span class="servico__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9" /><path d="M12 8v8M8 12h8" />
+                </svg>
+              </span>
+              <h3 class="servico__title">Outro</h3>
+              <p class="servico__desc">Outra ideia ou perfil? Conte como você quer ajudar o movimento.</p>
+            </div>
+            <div class="servico__foot">
+              <button type="button" class="servico__go servico__go--wide" data-open-form="Propor parceria — outro">Propor parceria →</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CALCULADORA -->
+    <section class="section" id="calculadora">
+      <div class="container">
+        <h2 class="section-title">Quanto cobrar? Faça a conta em 1 minuto</h2>
+        <p class="lead">Sem caixa-preta: informe seus números e veja o preço justo, com o cálculo explicado.</p>
+
+        <div class="panel calc">
+          <div class="field">
+            <label for="calc-custo">Quanto você paga por unidade (R$)</label>
+            <input id="calc-custo" type="text" inputmode="decimal" autocomplete="off" value="3,50" />
+            <p class="field__hint">Ex.: o valor que você paga no fornecedor por peça.</p>
+          </div>
+
+          <div class="field">
+            <label for="calc-perda">Perda ou estrago (a cada 100)</label>
+            <input id="calc-perda" type="text" inputmode="numeric" autocomplete="off" value="5" />
+            <p class="field__hint">Quantas peças se perdem ou estragam a cada 100.</p>
+          </div>
+
+          <div class="field">
+            <label for="calc-ganho">Quanto quer ganhar por unidade (R$)</label>
+            <input id="calc-ganho" type="text" inputmode="decimal" autocomplete="off" value="2,00" />
+            <p class="field__hint">Sua parte livre, por peça vendida.</p>
+          </div>
+
+          <div class="result" id="calc-resultado" aria-live="polite"></div>
+
+          <p class="note">Cálculo feito em centavos inteiros e arredondado só no final. Para incluir transporte, embalagem e maquininha, use o app completo.</p>
+          <a class="btn" href="https://registraai2026.web.app/" target="_blank" rel="noopener">Abrir o Gerência Aí completo</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PARCEIROS -->
+    <section class="section section--alt" id="parceiros">
+      <div class="container">
+        <h2 class="section-title">Quem constrói com a gente</h2>
+        <p class="lead">Instituições e projetos que apoiam o movimento e ajudam a tirá-lo do papel.</p>
+
+        <div class="cards-grid" id="partner-grid"></div>
+      </div>
+    </section>
+
+    <!-- COMO FUNCIONA -->
+    <section class="section" id="como-funciona">
+      <div class="container">
+        <h2 class="section-title">Como funciona o poder coletivo</h2>
+        <p class="lead">
+          A Central do Corre é uma empresa de impacto que organiza o poder coletivo de quem trabalha
+          por conta própria: como vendedores ambulantes, entregadores, motoristas de aplicativo, autônomas e
+          microempreendedoras entre outros.
+        </p>
+        <p>
+          Hoje, esses trabalhadores geram a renda e os dados que alimentam plataformas e mercados, mas
+          não têm comprovante de renda, histórico portátil, crédito nem canal para contestar uma decisão
+          injusta. A Central existe para mudar isso.
+        </p>
+        <p>
+          Funcionamos como um sindicato em espírito: reunimos, representamos, negociamos e pressionamos.
+          Somos uma empresa com fins lucrativos, o que nos permite crescer e nos manter sem depender de
+          doação. Não somos um sindicato registrado e trabalhamos com aliados jurídicos para formalizar
+          as conquistas.
+        </p>
+
+        <p class="lead">Quatro princípios que sustentam o movimento. Abra cada um para entender.</p>
+
+        <div class="accordion">
+          <details>
+            <summary>Pesquisa que nasce do chão</summary>
+            <p>As ferramentas geram dados de renda, custo e tratamento, sempre com consentimento. Parceiros acadêmicos transformam isso em estudo sobre quem quase nunca é pesquisado.</p>
+          </details>
+          <details>
+            <summary>Software aberto e explicável</summary>
+            <p>Quem contribui assina uma carta de princípios: sem decisão escondida, linguagem simples, funcionamento sem internet e respeito à LGPD.</p>
+          </details>
+          <details>
+            <summary>Negociação em grupo</summary>
+            <p>Compras coletivas, acordos com o poder público e pressão por reputação. Não somos sindicato registrado; trabalhamos com aliados jurídicos para formalizar as conquistas.</p>
+          </details>
+          <details>
+            <summary>Lucro com trava de missão</summary>
+            <p>A receita vem de parceiros e instituições, não de cobrar o essencial de quem trabalha. Nenhum dinheiro de quem criticamos ou auditamos.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <div class="footer-block">
+        <h2 class="footer-block__title">Apoio</h2>
+        <ul class="footer-list">
+          <li>
+            <svg class="footer-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7">
+              <rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" />
+              <circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none" />
+            </svg>
+            <span class="sr-only">Instagram:</span> Colégio Estadual Góes Calmon
+          </li>
+          <li>
+            <a href="https://sigadignitec.netlify.app/" target="_blank" rel="noopener">
+              <svg class="footer-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7">
+                <circle cx="12" cy="12" r="9" /><path d="M3 12h18" />
+                <path d="M12 3a14.5 14.5 0 0 1 0 18 14.5 14.5 0 0 1 0-18z" />
+              </svg>
+              <span class="sr-only">Site Dignitec:</span> sigadignitec.netlify.app
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="footer-block">
+        <h2 class="footer-block__title">Redes sociais idealizador</h2>
+        <ul class="footer-list">
+          <li>
+            <a href="https://www.instagram.com/mateusclaudio.silva/" target="_blank" rel="noopener">
+              <svg class="footer-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7">
+                <rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" />
+                <circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none" />
+              </svg>
+              <span class="sr-only">Instagram:</span> @mateusclaudio.silva
+            </a>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com/in/mateusclaudio/" target="_blank" rel="noopener">
+              <svg class="footer-icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+                <path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM2.9 9.5h4.16V21H2.9zM9.4 9.5h3.99v1.57h.06c.55-1.04 1.9-2.14 3.9-2.14 4.17 0 4.94 2.74 4.94 6.3V21h-4.16v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.32-1.96 2.69V21H9.4z" />
+              </svg>
+              <span class="sr-only">LinkedIn:</span> mateusclaudio
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/MateusClaudio" target="_blank" rel="noopener">
+              <svg class="footer-icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+                <path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.36 1.09 2.94.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z" />
+              </svg>
+              <span class="sr-only">GitHub:</span> MateusClaudio
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="footer-block">
+        <h2 class="footer-block__title">Redes sociais orientadora</h2>
+        <ul class="footer-list">
+          <li>
+            <a href="https://www.instagram.com/claudiabcout/" target="_blank" rel="noopener">
+              <svg class="footer-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7">
+                <rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" />
+                <circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none" />
+              </svg>
+              <span class="sr-only">Instagram:</span> @claudiabcout
+            </a>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com/in/claudiacoutinho/" target="_blank" rel="noopener">
+              <svg class="footer-icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+                <path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM2.9 9.5h4.16V21H2.9zM9.4 9.5h3.99v1.57h.06c.55-1.04 1.9-2.14 3.9-2.14 4.17 0 4.94 2.74 4.94 6.3V21h-4.16v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.32-1.96 2.69V21H9.4z" />
+              </svg>
+              <span class="sr-only">LinkedIn:</span> claudiacoutinho
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botão flutuante de acessibilidade -->
+  <a class="a11y-fab" href="#acessibilidade" aria-label="Ir para as opções de acessibilidade">
+    <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M7 6.5c2.8 1.2 7.2 1.2 10 0" /><path d="M12 6.5v5" />
+      <path d="M9 20l3-6 3 6" /><path d="M8.5 14h7" />
+      <circle cx="12" cy="3.3" r="1.3" />
+    </svg>
+  </a>
+
+  <!-- Formulário de participação e parceria (modal) -->
+  <dialog class="modal" id="form-dialog" aria-labelledby="form-titulo">
+    <form class="modal__form" id="form-participar">
+      <div class="modal__head">
+        <h2 class="modal__title" id="form-titulo">Participe do movimento</h2>
+        <button type="button" class="modal__close" data-close-form aria-label="Fechar formulário">×</button>
+      </div>
+      <p class="modal__hint">
+        Preencha seus dados para entrar no movimento ou propor uma parceria.
+        Ao enviar, abrimos o WhatsApp com tudo preenchido — é só tocar em enviar.
+      </p>
+
+      <div class="form-grid">
+        <div class="field">
+          <label for="f-nome">Nome</label>
+          <input id="f-nome" name="Nome" type="text" autocomplete="given-name" required />
+        </div>
+        <div class="field">
+          <label for="f-sobrenome">Sobrenome</label>
+          <input id="f-sobrenome" name="Sobrenome" type="text" autocomplete="family-name" required />
+        </div>
+        <div class="field">
+          <label for="f-cidade">Cidade</label>
+          <input id="f-cidade" name="Cidade" type="text" autocomplete="address-level2" required />
+        </div>
+        <div class="field">
+          <label for="f-bairro">Bairro</label>
+          <input id="f-bairro" name="Bairro" type="text" autocomplete="address-level3" required />
+        </div>
+        <div class="field">
+          <label for="f-telefone">Telefone <span class="field__opt">(preencha ao menos um)</span></label>
+          <input id="f-telefone" name="Telefone" type="tel" inputmode="tel" autocomplete="tel"
+                 maxlength="15" placeholder="(71) 90000-0000" />
+        </div>
+        <div class="field">
+          <label for="f-whatsapp">WhatsApp <span class="field__opt">(preencha ao menos um)</span></label>
+          <input id="f-whatsapp" name="WhatsApp" type="tel" inputmode="tel"
+                 maxlength="15" placeholder="(71) 90000-0000" />
+        </div>
+        <div class="field">
+          <label for="f-linkedin">LinkedIn <span class="field__opt">(opcional)</span></label>
+          <input id="f-linkedin" name="LinkedIn" type="url" placeholder="https://linkedin.com/in/…" />
+        </div>
+        <div class="field">
+          <label for="f-instagram">Instagram <span class="field__opt">(opcional)</span></label>
+          <input id="f-instagram" name="Instagram" type="text" placeholder="@seu.perfil" />
+        </div>
+        <div class="field">
+          <label for="f-tipo-doc">Tipo de documento</label>
+          <select id="f-tipo-doc" name="Tipo de documento" required>
+            <option value="CPF">CPF</option>
+            <option value="RG">RG</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-documento" id="f-documento-label">Número do CPF</label>
+          <input id="f-documento" name="Documento" type="text" inputmode="numeric"
+                 maxlength="14" placeholder="000.000.000-00" required />
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="f-categoria">Categoria da ferramenta</label>
+        <select id="f-categoria" name="Categoria da ferramenta" required>
+          <option value="Software">Software</option>
+          <option value="Pesquisa acadêmica">Pesquisa acadêmica</option>
+          <option value="Artigo">Artigo</option>
+          <option value="Pesquisa individual">Pesquisa individual</option>
+          <option value="Outro">Outro</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="f-descricao">Descrição da parceria/ferramenta</label>
+        <textarea id="f-descricao" name="Descrição da parceria/ferramenta" rows="4"
+                  placeholder="Conte o que você quer propor ou como quer participar do movimento." required></textarea>
+      </div>
+
+      <input type="hidden" name="Origem" id="f-origem" value="Participar agora" />
+
+      <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+
+      <div class="modal__actions">
+        <button type="button" class="btn btn--outline" data-close-form>Cancelar</button>
+        <button type="submit" class="btn" id="form-enviar">Enviar</button>
+      </div>
+    </form>
+  </dialog>
+
+  <noscript>
+    <p class="container note">Ative o JavaScript no navegador para carregar as ferramentas, a busca e a calculadora.</p>
+  </noscript>
+
+  <!-- WhatsApp que recebe o formulário: defina em assets/js/config.js (CDC.config.whatsapp). -->
+  <script src="assets/js/utils.js"></script>
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/icons.js"></script>
+  <script src="assets/js/filter-chips.js"></script>
+  <script src="assets/js/catalog.js"></script>
+  <script src="assets/js/calculator.js"></script>
+  <script src="assets/js/form.js"></script>
+  <script src="assets/js/a11y.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

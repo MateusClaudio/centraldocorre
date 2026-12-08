@@ -1,0 +1,6 @@
+# robots.txt — Central do Corre
+
+User-agent: *
+Allow: /
+
+Sitemap: https://centraldocorre.netlify.app/sitemap.xml
