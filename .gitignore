@@ -1,0 +1,14 @@
+# Pacote de compartilhamento gerado pelo Trae (artefato, não é código-fonte)
+/.trae-html-share-packages/
+
+# Dependências
+node_modules/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Variáveis de ambiente e segredos
+.env
+.env.*

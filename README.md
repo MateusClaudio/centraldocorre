@@ -87,9 +87,11 @@ Toda a configuração e o conteúdo ficam em [assets/js/config.js](assets/js/con
 
 ```js
 CDC.config = {
-  whatsapp: "5571983828278" // país + DDD + número, somente dígitos
+  whatsapp: "55DDDNUMERO" // país + DDD + número, somente dígitos
 };
 ```
+
+> O número real fica em `assets/js/config.js` e não é exposto aqui por privacidade. Ele é necessário no código para montar o link `wa.me`.
 
 Ao enviar o formulário, o site monta um link `https://wa.me/<whatsapp>?text=<dados>` e o abre. O visitante só precisa tocar em **enviar** no WhatsApp. Esse é o caminho recomendado para sites estáticos, pois não exige back-end, chave de API ou credenciais.
 
